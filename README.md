@@ -14,7 +14,7 @@ npm init -y
 
 Génère le fichier `package.json` avec les paramètres par défaut.
 
-![npm init](capture/init%20.png)
+![npm init](init%20.png)
 
 ---
 
@@ -26,7 +26,7 @@ npm install --save-dev jest
 
 Installation de  Jest .
 
-![jest install](capture/jest%20install.png)
+![jest install](jest%20install.png)
 
 ---
 
@@ -44,14 +44,14 @@ test('addition de 19 et 63 doit être égal à 82', () => {
 
 Avant correction, le test échoue car les valeurs passées ou attendues étaient incorrectes.
 
-![test raté](capture/test%20rat%C3%A9%20.png)
+![test raté](test%20rat%C3%A9%20.png)
 
 ---
 
 ## Étape 4 — Correction
 
 
-![correction](capture/correction%20.png)
+![correction](correction%20.png)
 
 ---
 
@@ -61,7 +61,7 @@ Avant correction, le test échoue car les valeurs passées ou attendues étaient
 npm test
 ```
 
-![test réussi](capture/premeir%20test%20r%C3%A9ussi%20.png)
+![test réussi](premeir%20test%20r%C3%A9ussi%20.png)
 
 Le test passe : **1 passed, 1 total**.
 
